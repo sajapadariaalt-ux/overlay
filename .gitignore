@@ -1,0 +1,9 @@
+.gradle/
+build/
+*/build/
+local.properties
+*.jks
+*.keystore
+rust-core/target/
+app/src/main/jniLibs/
+.DS_Store
